@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16 - Select, Textarea and Buttons</title>
+  <style>
+    .row { margin-bottom: 14px; }
+    textarea { display: block; margin-top: 6px; width: 420px; height: 130px; }
+    button { padding: 6px 12px; margin-right: 6px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <form>
+    <div class="row">
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="CSE">CSE</option>
+        <option value="ECE" selected>ECE</option>
+        <option value="ME">ME</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="feedback">Feedback:</label>
+      <textarea id="feedback" name="feedback" placeholder="Write here..."></textarea>
+    </div>
+
+    <div class="row">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+    </div>
+  </form>
+</body>
+</html>
