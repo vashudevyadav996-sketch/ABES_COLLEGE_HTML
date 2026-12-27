@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    padding: 20px;
+}
+
+/* Outer black-bordered box */
+.container {
+    border: 1px solid #000000;
+    padding: 10px 10px 40px 10px;
+    overflow: hidden; /* Clears floated child elements */
+}
+
+/* Grey header bar (Block element) */
+.header {
+    display: block;
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 16px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Inline element for red text */
+.header span {
+    display: inline;
+    color: red;
+}
+
+/* Reset list bullets */
+nav ul {
+    list-style-type: none;
+}
+
+/* First Row: Light Blue (Inline-Block) */
+.nav-primary {
+    margin-bottom: 10px;
+}
+
+.nav-primary li {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.nav-primary a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b3d9ff;
+    color: #1a237e;
+    padding: 6px 10px;
+}
+
+/* Second Row: Light Green (Float + Clear) */
+.nav-secondary {
+    clear: both;
+}
+
+.nav-secondary li {
+    float: left;
+    margin-right: 8px;
+}
+
+.nav-secondary a {
+    display: block;
+    text-decoration: none;
+    background-color: #90ee90;
+    color: #0b5345;
+    padding: 6px 10px;
+}
+
+/* Vashudev yadav 
+2026B01011169 */
